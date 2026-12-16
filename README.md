@@ -1,5 +1,7 @@
 # What Became of the Abbeys?
 
+> **Reuse.** The house list draws on Wikipedia and Wikidata and is shared under CC BY-SA 4.0. The Domesday household figures have separate non-commercial ShareAlike terms. Keep their notices separate when using the tables. [Source terms](LICENCES.md)
+
 **Source note.** The house list draws on Wikipedia and Wikidata and is shared under CC BY-SA 4.0. The household comparisons draw on the Hull Domesday Project under separate [non-commercial ShareAlike terms](https://opendomesday.org/about/).
 
 What stands today on the sites of the religious houses that Henry VIII closed between 1536 and 1540, and did the Cistercians really choose remote, empty places?
