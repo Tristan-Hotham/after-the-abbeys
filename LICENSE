@@ -33,3 +33,7 @@ Source exclusions
 
 The house list draws on Wikipedia and Wikidata and is shared under CC BY-SA 4.0. The Domesday household figures have separate non-commercial ShareAlike terms. Keep their notices separate when using the tables.
 See LICENCES.md for the component terms and links.
+
+Third-party material
+
+The household counts come from the Domesday Destiny place table. Credit J. J. N. Palmer, George Slater and the University of Hull. The conversion specifies non-commercial ShareAlike terms for the data. The exact edition and the translation terms for Little Domesday remain unconfirmed. Conversion and credits — https://github.com/embabel-worlds/realm-domesday/blob/main/DATA-LICENSE.md

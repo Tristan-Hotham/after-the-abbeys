@@ -64,3 +64,9 @@ Licences of this work: `data/houses.csv`, `data/houses.geojson`, `data/audit_sam
 Hotham, T. (2026) *What Became of the Abbeys? The afterlives and settings of the religious houses closed 1536 to 1540.* Zenodo. https://doi.org/10.5281/zenodo.23677173
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+## The 1086 figures
+
+The household counts come from the Domesday Destiny place table. Credit J. J. N. Palmer, George Slater and the University of Hull. The conversion specifies non-commercial ShareAlike terms for the data. The exact edition and the translation terms for Little Domesday remain unconfirmed. [Conversion and credits](https://github.com/embabel-worlds/realm-domesday/blob/main/DATA-LICENSE.md).
+
+I recalculated the nearest distance, number of places within 5 km and household totals within 5 and 10 km from [13,068 located places](https://github.com/Tristan-Hotham/domesday-destiny/blob/main/data/domesday_places.csv) using British National Grid coordinates. All four measures match for all 790 sites in the settings table at the published precision. The [Explorer downloads](https://www.domesdaybook.net/downloads) describe the source tables. This check covers the figures in the study. The historical conversion revision remains unverified.
