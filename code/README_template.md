@@ -67,6 +67,6 @@ I wrote the text, with drafting and editing assistance from Claude (Anthropic), 
 
 ## The 1086 figures
 
-The household counts come from the Domesday Destiny place table. Credit J. J. N. Palmer, George Slater and the University of Hull. The conversion specifies non-commercial ShareAlike terms for the data. The exact edition and the translation terms for Little Domesday remain unconfirmed. [Conversion and credits](https://github.com/embabel-worlds/realm-domesday/blob/main/DATA-LICENSE.md).
+The household measures match Domesday Destiny, reproduced from the Hull Domesday Project via the Explorer v1.1 conversion. Credit J. J. N. Palmer, George Slater and the University of Hull. Keep the data under non-commercial ShareAlike terms. Hull’s precise licence versions and translation rights remain unverified. [Source records and reproduction checks](https://github.com/Tristan-Hotham/after-the-abbeys/blob/main/DOMESDAY-SOURCES.md).
 
 I recalculated the nearest distance, number of places within 5 km and household totals within 5 and 10 km from [13,068 located places](https://github.com/Tristan-Hotham/domesday-destiny/blob/main/data/domesday_places.csv) using British National Grid coordinates. All four measures match for all 790 sites in the settings table at the published precision. The [Explorer downloads](https://www.domesdaybook.net/downloads) describe the source tables. This check covers the figures in the study. The historical conversion revision remains unverified.
