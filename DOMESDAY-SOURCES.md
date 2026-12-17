@@ -22,4 +22,16 @@ Of 14,334 places, 13,068 have coordinates. Recalculating from those locations ma
 
 Some Little Domesday counts depend on parsing text. The tables here do not reproduce the translated entries. Hull identifies the Phillimore translation edited by John Morris and others and revised by Caroline and Frank Thorn. Hull’s text omits Yorkshire for copyright reasons.
 
-The catalogue records checked in 2026 did not display item-specific licence versions. The conversion itself flags the translation licence for confirmation. Do not rely on this study to republish translated passages, manuscript images or the underlying database, or to authorise commercial use.
+### File licences
+
+The University of Hull’s research repository identifies each of the following files as [CC BY-NC-SA 2.0 UK, England and Wales](https://creativecommons.org/licenses/by-nc-sa/2.0/uk/). See the File Licence URL beside each download.
+
+| University of Hull deposit | File |
+| --- | --- |
+| [John Palmer, Domesday statistics database](https://hull-repository.worktribe.com/output/457946) | content.accdb |
+| [John Palmer, Places database](https://hull-repository.worktribe.com/output/457932/places-database) | content.accdb |
+| [Domesday text translation](https://hull-repository.worktribe.com/output/457930) | content.txt |
+
+Credit the named creators and the University of Hull, retain the licence link, identify changes and respect the non-commercial and ShareAlike conditions. The study uses numerical measures for nearby places and households. The study’s CC BY-NC-SA 4.0 notice covers the author’s contributions to these measures. The house list retains its separate terms.
+
+These records document the three deposited files. The v1.1 tables and their conversion are separate stages. This check does not establish that the original study checkout was identical to the university deposits. For translated passages consult the translation record and its exclusions. Manuscript images have separate rights.
